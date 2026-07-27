@@ -1,16 +1,25 @@
-Hello! My name is Dmitriy. I work with documentation, handling translations, notary matters, and various bureaucratic tasks.
-​
-I have always valued order in everything I do. Recently, I became passionate about Linux, started reading books on operating systems, and acquired "bare metal" hardware for practical learning.
+Dmitry Krahin
 
-​On a Ryzen 5 machine (512 GB SSD, 16 GB RAM), I installed Ubuntu 24.04 as my primary OS, configured VirtualBox, and virtualized Windows 10 and Ubuntu Server 26.04, which I access via SSH inside tmux.
+System administration and infrastructure enthusiast with a strong background in documentation, process organization, and administrative operations. Combines structured analytical thinking with hands-on technical competencies in Linux, automation, and virtualization.
 
-​I have written several Python bots, created Bash scripts to automate routine tasks, and found myself deeply immersed in the fascinating field of OSINT. This is where my love for order and structure truly shines.
+Technical Stack & Infrastructure
 
-​I soon realized that to collect, analyze, and store information effectively, I needed a dedicated virtual machine running a local AI model. For this purpose, I chose Llama 3, running within Ollama.
+* Operating Systems: Linux (Ubuntu 24.04 / Server 26.04), Windows
+* Virtualization & Shell: VirtualBox, SSH, tmux
+* Automation & Scripting: Python, Bash
+* Containers & Orchestration: Docker, Kubernetes (foundational study)
+* Databases & Monitoring: SQL, Prometheus, Grafana
+* Security & Analysis: Open Source Intelligence (OSINT), data structuring
 
-​In parallel, I am learning to work with Docker containers and SQL databases, exploring the applications of Prometheus and Grafana, and studying the principles of Kubernetes.
+Current Setup & Projects
 
-​dmitriy.k2025@outlook.com
+* Workstation: Ryzen 5, 16 GB RAM, 512 GB SSD (bare-metal Ubuntu deployment).
+* Environment: Nested virtualization via VirtualBox; management of multi-session remote environments using SSH and tmux.
+* Local AI Integration: Local deployment of Llama 3 via Ollama for secure data processing, analysis, and information structuring tasks.
+* Automation: Development of custom Python automation and Bash scripting to streamline routine operations and data parsing.
+
+Contact
+Email: dmitriy.k2025@outlook.com
 
 <!--
 **dmitriidevops/dmitriidevops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
