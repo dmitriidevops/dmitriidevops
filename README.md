@@ -1,4 +1,4 @@
-Dmitry Krahin
+Dmitry Krauhin
 
 System administration and infrastructure enthusiast with a strong background in documentation, process organization, and administrative operations. Combines structured analytical thinking with hands-on technical competencies in Linux, automation, and virtualization.
 
