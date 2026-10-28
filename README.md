@@ -1,7 +1,7 @@
-Dmitry Krauhin
-1С; Enterprises junior developer 
+Dmitry 
+1С; Enterprises AL developer 
 
-Email: dmitriy.k2025@outlook.com
+Email: dmitriy.kra2025@gmail.com
 
 
 
